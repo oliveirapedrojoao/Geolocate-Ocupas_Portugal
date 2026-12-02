@@ -36,14 +36,6 @@ python -m http.server 8000
 # abrir http://localhost:8000
 ```
 
-## Publicar no GitHub Pages
-
-1. Crie um repositório (por exemplo `ocupacoes-1974`) e carregue **todo o conteúdo desta pasta**, mantendo as subpastas (`data/`, `dados-abertos/`, …). Pela interface web basta arrastar os ficheiros e pastas para *Add file → Upload files*; nenhum ficheiro passa o limite de 25 MB.
-2. Em *Settings → Pages*, escolha *Deploy from a branch*, ramo `main`, pasta `/ (root)`.
-3. Ao fim de um ou dois minutos o mapa fica em `https://<utilizador>.github.io/ocupacoes-1974/`.
-
-O site não precisa de compilação. As bibliotecas vêm de CDN: Leaflet 1.9.4, Leaflet.markercluster 1.5.3 e topojson-client 3.0.2 (cdnjs), e os tipos de letra Abril Fatface, Chivo, Courier Prime e Spectral (Google Fonts, licença SIL Open Font License).
-
 ## Dados abertos
 
 | Ficheiro | Conteúdo |
