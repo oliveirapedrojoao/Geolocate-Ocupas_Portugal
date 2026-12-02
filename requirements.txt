@@ -1,0 +1,4 @@
+# Para regenerar os dados (o site em si não precisa de nada instalado)
+openpyxl
+shapely
+osmium
